@@ -1,0 +1,66 @@
+body { margin:0; background:#FFF8EE; color:#2F7F7B; font:16px/1.5 Nunito,"Segoe UI",Arial,sans-serif; }
+.container-fluid { padding:0; }
+header { background:#2F7F7B; color:white; }
+.bar, main { width:min(1420px,94%); margin:auto; }
+.bar,.heading,.cardhead,.review { display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+.bar { min-height:66px; padding:9px 0; }
+.brand { font-size:22px; font-weight:750; letter-spacing:-.4px; }
+.brand i { color:#F2B705; margin-right:7px; }
+.lab { font-weight:600; }
+main { padding:24px 0 48px; }
+.heading { margin-bottom:22px; }
+h1,h2,p { margin:0; line-height:1.35; }
+h1 { font-size:clamp(32px,3vw,42px); font-weight:800; letter-spacing:-1.2px; }
+h2 { font-size:22px; font-weight:750; letter-spacing:-.35px; }
+.source { font-weight:600; font-size:15px; background:white; padding:8px 14px; border-radius:9px; overflow-wrap:anywhere; }
+.workspace { display:grid; grid-template-columns:316px minmax(0,1fr); gap:22px; align-items:start; }
+aside,.card,.tile { background:white; border:1px solid #D7E5E2; border-radius:16px; box-shadow:0 3px 9px #2F7F7B09; }
+aside { background:#FFF9FB; border-top:8px solid #E8A0B4; padding:20px; }
+aside h2 { margin-bottom:15px; }
+.shiny-input-container:not(.shiny-input-container-inline) { width:100%; max-width:100%; }
+.form-group { margin-bottom:15px; }
+label,summary { font-weight:650; }
+.form-control,.input-group .form-control { height:41px; border:1px solid #2F7F7B; border-radius:7px; background:white; color:#2F7F7B; font-size:15px; box-shadow:none; padding:7px 8px; }
+.form-control::placeholder { color:#2F7F7B; opacity:1; }
+.dates { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.dates .form-group,section,.review>* { min-width:0; }
+.btn,.btn-default,.btn:focus,.btn-default:focus { background:#8D6500; border:2px solid #8D6500; color:white; font-size:15px; font-weight:650; padding:8px 13px; border-radius:8px; min-height:41px; line-height:1.4; }
+.btn:hover,.btn:active,.btn-default:active,.btn:active:focus { background:#725000; border-color:#725000; color:white; }
+.btn-file { padding-inline:10px; }
+.shiny-file-input-progress { margin:3px 0 0; height:6px; }
+.progress-bar { background:#2F7F7B; color:white; } .shiny-file-input-progress.progress { overflow:hidden; }
+hr { border-color:#E8A0B4; margin:8px 0 20px; }
+.checkbox input { width:18px; height:18px; accent-color:#2F7F7B; margin-left:-26px; }
+.checkbox label { padding-left:26px; }
+details { margin-top:16px; }
+summary { cursor:pointer; padding:4px 0; text-decoration:underline; text-underline-offset:3px; }
+details p { margin-top:8px; }
+.metrics>div { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
+.tile { padding:15px 18px; font-weight:600; }
+.tile strong { display:block; font-size:34px; line-height:1.15; margin-top:4px; font-variant-numeric:tabular-nums; }
+.tile:first-child { border-left:6px solid #E8A0B4; }
+.tile:nth-child(4) { border-left:6px solid #F2B705; }
+.card { margin-top:18px; padding:22px; }
+.cardhead { margin-bottom:12px; }
+#trend img { cursor:crosshair; }
+.review { align-items:flex-end; margin:16px 0 10px; }
+.review .form-group { flex:1 1 260px; margin:0; } #toggle { min-height:41px; }
+#toggle:disabled { opacity:1; background:white; border-color:#2F7F7B; color:#2F7F7B; cursor:default; }
+.scroll { overflow:auto; }
+.ledger { max-height:330px; }
+.table { width:100% !important; margin:8px 0; color:#2F7F7B; font-size:15px; }
+.table>thead>tr>th { background:#2F7F7B; color:white; padding:9px; white-space:nowrap; }
+.table>tbody>tr>td { padding:9px; white-space:nowrap; }
+.table>tbody>tr:nth-child(even) { background:#FFF9FB; }
+.hint { font-size:14px; margin-top:6px; }
+#problem:not(:empty),.shiny-output-error { color:#2F7F7B; background:white; padding:20px; border-left:6px solid #E8A0B4; font-weight:600; }
+#ad { font-weight:650; margin-bottom:10px; }
+.datepicker table tr td,.datepicker table tr th { color:#2F7F7B; background:white; }
+.datepicker table tr td.active,.datepicker table tr td.active:hover,.datepicker table tr td.active.active { background:#2F7F7B; color:white; text-shadow:none; }
+.skip { position:absolute; left:-10000px; background:white; color:#2F7F7B; padding:10px; }
+.skip:focus { left:12px; top:10px; z-index:10; color:#2F7F7B; }
+:focus-visible,.btn-file:focus-within { outline:3px solid #2F7F7B !important; outline-offset:3px; box-shadow:0 0 0 3px white !important; }
+@media (max-width:1050px) { .metrics>div { grid-template-columns:1fr 1fr; } }
+@media (max-width:850px) { .workspace { grid-template-columns:minmax(0,1fr); } .card { padding:15px; } .bar { gap:5px; } }
+@media (max-width:420px) { .dates { grid-template-columns:1fr; } .tile { padding:12px 10px; } .lab { display:none; } .card { padding:12px; } }
+@media (prefers-reduced-motion:reduce) { .load-container *,.load-container *::before,.load-container *::after { animation:none !important; } }
